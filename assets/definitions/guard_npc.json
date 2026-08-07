@@ -1,0 +1,11 @@
+{
+  "id": "guard_npc",
+  "displayName": "Guard",
+  "description": "A city guard who keeps the peace.",
+  "model": "models/npcs/human_male_guard.glb",
+  "interactable": true,
+  "interactions": [
+    { "id": "talk-to", "label": "Talk-to" },
+    { "id": "examine", "label": "Examine" }
+  ]
+}
