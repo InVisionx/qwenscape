@@ -1,0 +1,13 @@
+{
+  "id": "oak_tree",
+  "displayName": "Oak Tree",
+  "description": "A sturdy oak tree that can be chopped for wood.",
+  "model": "models/environment/oak_tree.glb",
+  "interactable": true,
+  "interactions": [
+    { "id": "chop", "label": "Chop" },
+    { "id": "examine", "label": "Examine" }
+  ],
+  "walkable": false,
+  "solid": true
+}

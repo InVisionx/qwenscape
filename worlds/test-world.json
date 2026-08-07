@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "test-world",
+  "name": "Test World",
+  "description": "A simple test world for development and validation",
+  "objects": [
+    {
+      "instanceId": "oak_tree_001",
+      "definitionId": "oak_tree",
+      "definitionType": "object",
+      "position": { "x": 10, "y": 0, "z": 25 },
+      "rotation": { "x": 0, "y": 45, "z": 0 },
+      "scale": { "x": 1, "y": 1, "z": 1 }
+    },
+    {
+      "instanceId": "rock_001",
+      "definitionId": "granite_rock",
+      "definitionType": "object",
+      "position": { "x": -15, "y": 0, "z": 30 },
+      "rotation": { "x": 0, "y": 0, "z": 0 },
+      "scale": { "x": 1.5, "y": 1.5, "z": 1.5 }
+    },
+    {
+      "instanceId": "guard_001",
+      "definitionId": "guard_npc",
+      "definitionType": "npc",
+      "position": { "x": 0, "y": 0, "z": 0 },
+      "rotation": { "x": 0, "y": 90, "z": 0 },
+      "scale": { "x": 1, "y": 1, "z": 1 }
+    }
+  ],
+  "spawnPoint": { "x": 0, "y": 0, "z": 5 }
+}
